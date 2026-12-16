@@ -1,0 +1,175 @@
+[
+    {
+        "id": 1,
+        "incident": "Website server is down",
+        "root_cause": "Server overloaded",
+        "resolution": "Checked server capacity and restarted the affected service",
+        "status": "Resolved"
+    },
+    {
+        "id": 2,
+        "incident": "Database connection failed",
+        "root_cause": "Database connection limit reached",
+        "resolution": "Checked active connections and adjusted connection capacity",
+        "status": "Resolved"
+    },
+    {
+        "id": 3,
+        "incident": "Application running slowly",
+        "root_cause": "High CPU utilization",
+        "resolution": "Identified resource-intensive process and optimized workload",
+        "status": "Resolved"
+    },
+    {
+        "id": 4,
+        "incident": "Email service is not responding",
+        "root_cause": "Email server service stopped",
+        "resolution": "Restarted the email service and checked connectivity",
+        "status": "Resolved",
+        "date": "2026-12-16T15:14:11.208410"
+    },
+    {
+        "incident": "Website server is not responding to users and customers cannot access the website.",
+        "root_cause": "web server service stopped\nunexpectedly",
+        "resolution": "Restarted the web server and verified website connectivity.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T16:08:00.671271",
+        "id": 5
+    },
+    {
+        "incident": "Database server is not responding and users cannot access the application.",
+        "root_cause": "web server service stopped\nunexpectedly",
+        "resolution": "Restarted the web server and verified website connectivity.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T16:09:46.290714",
+        "id": 6
+    },
+    {
+        "incident": "Users are unable to log in to the application. The login page displays an authentication error even when users enter the correct username and password.",
+        "root_cause": "web server service stopped\nunexpectedly",
+        "resolution": "Restarted the web server and verified website connectivity.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T16:14:32.355469",
+        "id": 7
+    },
+    {
+        "incident": "Users are unable to log in to the application. The login page displays an authentication error even when users enter the correct username and password.",
+        "root_cause": "web server service stopped\nunexpectedly",
+        "resolution": "Restarted the web server and verified website connectivity.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T16:16:07.883819",
+        "id": 8
+    },
+    {
+        "incident": "The application server is overloaded, and users are experiencing slow response times. Some requests are timing out, and the website is taking too long to load.",
+        "root_cause": "High server CPU and memory utilization caused the application to respond slowly.",
+        "resolution": "Identified resource-intensive processes, optimized the workload, and verified that server response times improved.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T16:17:54.473213",
+        "id": 9
+    },
+    {
+        "incident": "The company email service is not responding. Employees cannot send or receive emails, and the email application displays a connection error.",
+        "root_cause": "The email server service stopped unexpectedly.",
+        "resolution": "Restarted the email service, checked server connectivity, and verified that sending and receiving emails worked successfully",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T16:20:11.357578",
+        "id": 10
+    },
+    {
+        "incident": "The inventory management system is not updating product stock quantities. Employees are unable to view the latest stock information, and incorrect inventory details are being displayed",
+        "root_cause": "Inventory database synchronization failed due to a background service error.",
+        "resolution": "Restored the inventory synchronization service, checked database connectivity, and verified that stock quantities were updating correctly",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T16:27:32.408109",
+        "id": 11
+    },
+    {
+        "incident": "The inventory management system is not updating product stock quantities. Employees are unable to view the latest stock information, and incorrect inventory details are being displayes",
+        "root_cause": "Inventory database synchronization failed due to a background service error.",
+        "resolution": "Restored the inventory synchronization service, checked database connectivity, and verified that stock quantities were updating correctly",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T16:50:57.296668",
+        "id": 12
+    },
+    {
+        "incident": "Database server is not responding.",
+        "root_cause": "Database connection limit reached.",
+        "resolution": "Checked active connections and adjusted connection capacity.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T17:26:28.704903",
+        "id": 13
+    },
+    {
+        "incident": "The database server is responding very slowly, and users are unable to access the application. Multiple database connection timeouts are occurring.",
+        "root_cause": "The database server was overloaded due to too many simultaneous connections, resulting in connection timeouts.",
+        "resolution": "Optimized database queries, increased the database connection pool limit, and restarted the database service. Verified that users could access the application successfully.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T17:55:06.541305",
+        "id": 14
+    },
+    {
+        "incident": "The company website is not loading. Users are receiving a 503 service unavailable error, and customers cannot access the online services",
+        "root_cause": "The webserver was overloaded due to a high number of incoming user requests, causing the server to return a 503 service unavailable errror.",
+        "resolution": "The IT team investigated the server logs, identified excessive incoming requests, increased server capacity, optimized server resources, and restarted the web server. After the changes, the website was tested and confirmed to be accessible to users.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T18:07:59.510575",
+        "id": 15
+    },
+    {
+        "incident": "The company website is not loading. Users are receiving a 503 service unavailable error, and customers cannot access the online services",
+        "root_cause": "The webserver was overloaded due to a high number of incoming user requests, causing the server to return a 503 service unavailable errror.",
+        "resolution": "The IT team investigated the server logs, identified excessive incoming requests, increased server capacity, optimized server resources, and restarted the web server. After the changes, the website was tested and confirmed to be accessible to users.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T18:10:15.637535",
+        "id": 16
+    },
+    {
+        "incident": "The company website is not loading. Users are receiving a 503 service unavailable error, and customers cannot access the online services",
+        "root_cause": "The webserver was overloaded due to a high number of incoming user requests, causing the server to return a 503 service unavailable errror.",
+        "resolution": "The IT team investigated the server logs, identified excessive incoming requests, increased server capacity, optimized server resources, and restarted the web server. After the changes, the website was tested and confirmed to be accessible to users.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T18:10:18.886879",
+        "id": 17
+    },
+    {
+        "incident": "The company website is not loading. Users are receiving a 503 service unavailable error, and customers cannot access the online services",
+        "root_cause": "The webserver was overloaded due to a high number of incoming user requests, causing the server to return a 503 service unavailable errror.",
+        "resolution": "The IT team investigated the server logs, identified excessive incoming requests, increased server capacity, optimized server resources, and restarted the web server. After the changes, the website was tested and confirmed to be accessible to users.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T18:10:20.833124",
+        "id": 18
+    },
+    {
+        "incident": "The company website is not loading. Users are receiving a 503 service unavailable error, and customers cannot access the online services",
+        "root_cause": "The webserver was overloaded due to a high number of incoming user requests, causing the server to return a 503 service unavailable errror.",
+        "resolution": "The IT team investigated the server logs, identified excessive incoming requests, increased server capacity, optimized server resources, and restarted the web server. After the changes, the website was tested and confirmed to be accessible to users.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T18:10:21.819423",
+        "id": 19
+    },
+    {
+        "incident": "The company website is not loading. Users are receiving a 503 service unavailable error, and customers cannot access the online services",
+        "root_cause": "The webserver was overloaded due to a high number of incoming user requests, causing the server to return a 503 service unavailable error.",
+        "resolution": "The IT team investigated the server logs, identified excessive incoming requests, increased server capacity, optimized server resources, and restarted the web server. After the changes, the website was tested and confirmed to be accessible to users.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T18:10:56.197118",
+        "id": 20
+    },
+    {
+        "incident": "The company website is not loading. Users are receiving a 503 service unavailable error, and customers cannot access the online services",
+        "root_cause": "The webserver was overloaded due to a high number of incoming user requests, causing the server to return a 503 service unavailable error.",
+        "resolution": "The IT team investigated the server logs, identified excessive incoming requests, increased server capacity, optimized server resources, and restarted the web server. After the changes, the website was tested and confirmed to be accessible to users.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T18:10:57.902674",
+        "id": 21
+    },
+    {
+        "incident": "The company website is not loading. Users are receiving a 503 service unavailable error, and customers cannot access the online services",
+        "root_cause": "The webserver was overloaded due to a high number of incoming user requests, causing the server to return a 503 service unavailable error.",
+        "resolution": "The IT team investigated the server logs, identified excessive incoming requests, increased server capacity, optimized server resources, and restarted the web server. After the changes, the website was tested and confirmed to be accessible to users.",
+        "status": "Resolved",
+        "resolved_at": "2026-12-16T18:11:19.330752",
+        "id": 22
+    }
+]
