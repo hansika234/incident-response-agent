@@ -149,4 +149,4 @@ The project aims to reduce repetitive troubleshooting effort, improve access to 
 ---
 
 Built with Python, Gemini AI, and Hindsight Memory.
-https://drive.google.com/file/d/1vtaPy8d0spSPxTvKR6g7M5yAGuXFLGIX/view?usp=sharing
+https://drive.google.com/file/d/1jzeo5SC_xqnO_q9GIlXvif9_9W5_ZFRe/view?usp=drive_link
